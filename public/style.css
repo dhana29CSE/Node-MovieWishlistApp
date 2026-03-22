@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+}
+
+.top-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  flex: 1;
+}
+
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background: #ff9800;
+  color: white;
+}
+
+.dark-btn {
+  background: black;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+.badge {
+  display: inline-block;
+  background: #eee;
+  padding: 5px 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.actions button {
+  flex: 1;
+  margin: 5px;
+}
+
+.favorite {
+  background: pink;
+}
+
+.watch {
+  background: lightgreen;
+}
+
+.delete {
+  background: red;
+  color: white;
+}
+
+.dark {
+  background: #121212;
+}
+
+.dark .card {
+  background: #1e1e1e;
+  color: white;
+}
